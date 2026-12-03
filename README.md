@@ -5,7 +5,7 @@ A cleaner, network fixer and privacy checker for Windows 10 and 11 (64-bit).
 ## Install
 
 1. Download `Covex.zip` from the [latest release](../../releases/latest).
-2. Extract it to its own folder, anywhere you like.
+2. Extract it anywhere you like. Everything is in one `Covex` folder.
 3. Open `Covex.exe`. Make a shortcut to it if you want one.
 
 You need a key to use it. Windows may warn about an unknown publisher, because the app has no paid certificate.
