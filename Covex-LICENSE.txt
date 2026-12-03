@@ -1,0 +1,91 @@
+COVEX LICENCE
+Copyright (c) 2026 the Covex developer. All rights reserved.
+
+Covex is free to use, but it is not open source and it is not yours to copy,
+change, share or sell. By installing or using Covex you agree to this licence.
+If you don't agree, delete Covex.
+
+1. WHAT YOU MAY DO
+   - Download Covex from its official release page, or directly from the Covex
+     developer.
+   - Install it and use it on your own devices, for free.
+   - Keep one backup copy for yourself.
+   Everything else needs written permission from the Covex developer first.
+
+2. WHAT YOU MAY NOT DO
+   a) Sell, resell, rent, lease or sublicense Covex, or charge for access to
+      it, for its key, or for installing it. This includes putting it behind
+      ads, paywalls, paid memberships, paid link shorteners or "donations".
+   b) Copy, share, upload, mirror, repost or bundle Covex, or any part of it,
+      changed or not. Share the official link instead.
+   c) Change, patch, crack, translate or make anything based on Covex.
+   d) Reverse engineer, decompile, disassemble or deobfuscate Covex, or try to
+      get its source code.
+   e) Copy or reuse its code, design, interface, texts, logo or name, or use
+      them in another product.
+   f) Remove or bypass the key screen, the update signature check, this
+      licence or any copyright notice.
+   g) Rebrand Covex, claim you made it, or pretend to be its developer or an
+      official source.
+   h) Use Covex on a device without its owner's permission, or to break a law.
+
+3. OWNERSHIP
+   Covex is licensed, not sold. The Covex developer keeps every right that this
+   licence doesn't clearly give you. Being able to download Covex from a public
+   page gives you no rights beyond this licence.
+
+4. IF YOU BREAK THIS LICENCE
+   Your right to use Covex ends at once and without notice. You must stop using
+   it and delete every copy. The Covex developer may have copies taken down and
+   use any legal remedy available, including claiming damages and any money
+   made from Covex.
+
+5. UPDATES
+   Covex can update itself. You can turn this off in Settings. Features may be
+   changed or removed, and updates may stop at any time. This licence also
+   covers updates, unless one comes with a newer licence.
+
+6. NO WARRANTY
+   Covex is provided "as is", without any warranty. It deletes files and changes
+   network and privacy settings when you tell it to, so you use it at your own
+   risk. Its privacy results are help, not a promise that you are anonymous or
+   secure.
+
+7. LIABILITY
+   As far as the law allows, the Covex developer is not liable for any damage
+   or loss from using Covex or from not being able to use it, such as lost
+   files, data, money or internet access.
+
+8. THE LAW COMES FIRST
+   Nothing here takes away rights that the law doesn't allow a licence to take
+   away. If one part can't be enforced, the rest still applies. Where the terms
+   of the website you got Covex from give its users rights that can't be
+   excluded, those rights stay.
+
+9. PARTS MADE BY OTHERS
+   Covex contains Microsoft .NET and WPF, and Microsoft runtime files
+   (vcruntime140_cor3.dll and D3DCompiler_47_cor3.dll). Those parts stay under
+   their own licences, and nothing above limits your rights to them. More at
+   https://github.com/dotnet/core/blob/main/license-information.md
+
+   .NET and WPF are under the MIT License:
+
+   Copyright (c) .NET Foundation and Contributors
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
